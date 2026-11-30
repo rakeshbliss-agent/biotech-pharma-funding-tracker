@@ -5400,5 +5400,21 @@
     "Source": "Business Wire - Pharma RSS",
     "__source_url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpQWQ==",
     "__source_tag": "reputable_news"
+  },
+  {
+    "Deal date": "",
+    "Acquirer": "<a href=\"https://www.fiercebiotech.com/biotech/schrodinger-forms-ties-sequencing-automation-outfit-enpicom-eur22m\" hreflang=\"en\">Schrödinger",
+    "Target": "sequencing automation outfit Enpicom in €22M biologics deal</a>",
+    "Deal type": "Acquisition/Merger",
+    "Upfront": "€22M",
+    "Total value": "€22M",
+    "Therapeutic Area": "",
+    "Modality": "",
+    "Segment": "",
+    "Target HQ Country": "",
+    "Description": "<a href=\"https://www.fiercebiotech.com/biotech/schrodinger-forms-ties-sequencing-automation-outfit-enpicom-eur22m\" hreflang=\"en\">Schrödinger acquires sequencing automation outfit Enpicom in €22M biologics deal</a> Computational discovery biotech Schrödinger has acquired sequencing automation company Enpicom in an all-cash deal worth €22 million.",
+    "Source": "FierceBiotech - RSS",
+    "__source_url": "https://www.fiercebiotech.com/rss/xml",
+    "__source_tag": "reputable_news"
   }
 ]
